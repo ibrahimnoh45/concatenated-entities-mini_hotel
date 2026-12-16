@@ -2,13 +2,12 @@ MINI HOTEL ROOM BOOKING SYSTEM
 
 HOW TO RUN
 1. install xampp
-2. cut or copy the folder and paste it in the folder named "htdocs"
+2. cut or copy the folder named "mini_hotel" and paste it in the folder named "htdocs"
 3. start xampp 
 4. start apache and MySQL
 5. open phpMyAdmin  through searching " http://localhost/phpMyAdmin " in your web browser
-6. import the SQL file "mini_hotel"
-7. Open the mini_hotel folder.
-8. open it with a browser using the either path to any html file  
+6. create a database named mini_hotel and import the SQL file "mini_hotel into it"
+7. open it with a browser using the either path to any html file  
 for example "http://localhost/mini_hotel/index.html".
 =================================================================================================================================
 Use this admin account as admin accounts cannot be created through registration:
@@ -21,5 +20,17 @@ registration.php  : registration related php code
 api.php : booking rooms related operations php code 
 css : contains the style code for the html pages 
 ================================================================================================================================= 
-Room availablity is decided by dates . 
-no room overlapping allowed . 
+Optional : 
+
+HOW TO RUN AUTOMATED TESTS (PHPUnit)
+
+Prerequisites:
+- Composer installed on your system (https://getcomposer.org/)
+- In XAMPP's php.ini (C:\xampp\php\php.ini), ensure "extension=zip" is uncommented (remove the leading ";") and restart Apache if needed.
+
+Steps:
+1. Open phpMyAdmin ("http://localhost/phpMyAdmin"), create a new database named "mini_hotel_test", and import "mini_hotel_test.sql" into it.
+   (Note: Tests truncate tables automatically, so never point tests to the main "mini_hotel" database.)
+2. Open a terminal inside the "tests" folder (where composer.json is located).
+3. Run "composer install" to download PHPUnit dependencies.
+4. Run ".\vendor\bin\phpunit --bootstrap php\bootstrap.php php" (or add "--testdox" for readable output).
