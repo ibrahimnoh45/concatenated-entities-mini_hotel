@@ -1,0 +1,224 @@
+Api Access
+ [x] Guests cannot use get action with data set #0
+ [x] Guests cannot use get action with data set #1
+ [x] Guests cannot use get action with data set #2
+ [x] Guests cannot use get action with data set #3
+ [x] Guests cannot use post action with data set #0
+ [x] Guests cannot use post action with data set #1
+ [x] Guests cannot use post action with data set #2
+ [x] Guests cannot use post action with data set #3
+ [x] Guests cannot use post action with data set #4
+ [x] Guests cannot use post action with data set #5
+ [x] Guests cannot use post action with data set #6
+ [x] Guests cannot use post action with data set #7
+ [x] Regular users cannot use admin get action with data set #0
+ [x] Regular users cannot use admin post action with data set #0
+ [x] Regular users cannot use admin post action with data set #1
+ [x] Regular users cannot use admin post action with data set #2
+ [x] Regular users cannot use admin post action with data set #3
+ [x] Regular users cannot use admin post action with data set #4
+ [x] Admin actions do nothing when called by a guest or user
+ [x] Booking changes require post not get with data set #0
+ [x] Booking changes require post not get with data set #1
+ [x] Booking changes require post not get with data set #2
+ [x] Admin changes require post not get with data set #0
+ [x] Admin changes require post not get with data set #1
+ [x] Admin changes require post not get with data set #2
+ [x] Admin changes require post not get with data set #3
+ [x] Admin changes require post not get with data set #4
+ [x] Unknown action is rejected
+ [x] Missing action is rejected
+ [x] Action names are case sensitive
+ [x] Admin can reach admin endpoints
+ [x] Get initial data is public
+ [x] Get initial data works with empty tables
+
+Api Bookings
+ [x] Creates a booking and calculates the total
+ [x] Nightly rate comes from the room type
+ [x] A single night is charged one night
+ [x] Booking is always created for the logged in user
+ [x] Client cannot choose the status or price
+ [x] Future booking marks the room reserved
+ [x] Booking that starts today marks the room occupied
+ [x] Rejects malformed dates with data set "impossible date"
+ [x] Rejects malformed dates with data set "not a date"
+ [x] Rejects malformed dates with data set "both empty"
+ [x] Rejects malformed dates with data set "missing leading 0"
+ [x] Rejects malformed dates with data set "wrong separator"
+ [x] Rejects malformed dates with data set "checkout invalid"
+ [x] Checkout must be after checkin with data set "same day"
+ [x] Checkout must be after checkin with data set "day before"
+ [x] Checkout must be after checkin with data set "week before"
+ [x] Check in in the past is rejected
+ [x] Room id is required
+ [x] Unknown room gives 404
+ [x] Room under maintenance cannot be booked
+ [x] Rooms that are reserved or occupied today can still be booked for other dates
+ [x] Overlapping bookings are rejected with data set "identical dates"
+ [x] Overlapping bookings are rejected with data set "overlaps the start"
+ [x] Overlapping bookings are rejected with data set "overlaps the end"
+ [x] Overlapping bookings are rejected with data set "inside the existing stay"
+ [x] Overlapping bookings are rejected with data set "surrounds the existing stay"
+ [x] Overlapping bookings are rejected with data set "one night inside"
+ [x] Back to back bookings are allowed with data set "starts on the existing check-out day"
+ [x] Back to back bookings are allowed with data set "ends on the existing check-in day"
+ [x] Back to back bookings are allowed with data set "long stay after"
+ [x] Back to back bookings are allowed with data set "long stay before"
+ [x] A confirmed or completed booking also blocks the room
+ [x] A canceled booking does not block the room
+ [x] Bookings for other rooms do not conflict
+ [x] Regular user sees only their own bookings newest first
+ [x] Admin sees every booking
+ [x] No bookings gives an empty list
+ [x] Busy rooms lists rooms booked during the period
+ [x] Busy rooms ignores canceled bookings and back to back dates
+ [x] A room booked twice is listed once
+ [x] Busy rooms rejects invalid dates with data set "missing both"
+ [x] Busy rooms rejects invalid dates with data set "garbage"
+ [x] Busy rooms rejects invalid dates with data set "equal dates"
+ [x] Busy rooms rejects invalid dates with data set "reversed"
+ [x] Room bookings lists upcoming and current stays in date order
+ [x] Room bookings leaves out past and canceled stays and other rooms
+ [x] Owner can change dates and the price is recalculated
+ [x] Regular users cannot change the status except to cancel
+ [x] Owner can cancel through update and the room is freed up
+ [x] User cannot edit someone elses booking
+ [x] User cannot edit a canceled booking
+ [x] Changing dates into another booking is rejected
+ [x] A booking does not conflict with itself
+ [x] Unknown booking gives 404
+ [x] Update rejects invalid and reversed dates
+ [x] Admin can set any valid status on any booking with data set #0
+ [x] Admin can set any valid status on any booking with data set #1
+ [x] Admin can set any valid status on any booking with data set #2
+ [x] Admin can set any valid status on any booking with data set #3
+ [x] Admin cannot set an invalid status with data set #0
+ [x] Admin cannot set an invalid status with data set #1
+ [x] Admin cannot set an invalid status with data set #2
+ [x] Admin cannot set an invalid status with data set #3
+ [x] Canceling skips the date conflict check
+ [x] Regular user cannot move a booking into the past
+ [x] Owner can cancel their booking
+ [x] Canceling keeps the room reserved when another booking remains
+ [x] User cannot cancel someone elses booking
+ [x] Admin can cancel any booking
+ [x] Canceling an unknown or missing booking gives 404
+ [x] Canceling twice is harmless
+ [x] A canceled slot can be booked again
+
+Api Report
+ [x] An empty hotel has no occupied rooms
+ [x] Counts occupied maintenance and free rooms
+ [x] Check in day counts but check out day does not
+ [x] Canceled bookings are not counted
+ [x] Each stay shows room guest and price sorted by room number
+ [x] Free rooms never goes negative
+ [x] Invalid dates are rejected with data set #0
+ [x] Invalid dates are rejected with data set #1
+ [x] Invalid dates are rejected with data set #2
+ [x] Invalid dates are rejected with data set #3
+
+Api Room Types
+ [x] Admin can create a room type
+ [x] Passing an existing type id updates instead of creating
+ [x] New rate applies to future bookings but not to existing ones
+ [x] Rate is rounded to two decimals and zero is allowed
+ [x] Room type input is validated with data set "empty name"
+ [x] Room type input is validated with data set "blank name"
+ [x] Room type input is validated with data set "name too long"
+ [x] Room type input is validated with data set "rate not numeric"
+ [x] Room type input is validated with data set "rate empty"
+ [x] Room type input is validated with data set "negative rate"
+ [x] Room type input is validated with data set "capacity zero"
+ [x] Room type input is validated with data set "capacity text"
+ [x] Room type input is validated with data set "capacity decimal"
+ [x] Room type input is validated with data set "capacity empty"
+ [x] Room type input is validated with data set "capacity negative"
+ [x] A fifty character name is allowed
+ [x] Unused room type can be deleted
+ [x] Room type in use cannot be deleted
+
+Api Rooms
+ [x] Admin can add a room
+ [x] Added room can start in maintenance
+ [x] Status defaults to available and room number is trimmed
+ [x] Floor zero and a ten character room number are allowed
+ [x] Add room validates its input with data set "empty number"
+ [x] Add room validates its input with data set "blank number"
+ [x] Add room validates its input with data set "number too long"
+ [x] Add room validates its input with data set "floor not a number"
+ [x] Add room validates its input with data set "negative floor"
+ [x] Add room validates its input with data set "decimal floor"
+ [x] Add room validates its input with data set "empty floor"
+ [x] Add room validates its input with data set "occupied is derived"
+ [x] Add room validates its input with data set "unknown status"
+ [x] Add room validates its input with data set "type id zero"
+ [x] Add room validates its input with data set "unknown type"
+ [x] Add room validates its input with data set "type not numeric"
+ [x] Duplicate room numbers are rejected
+ [x] Admin can edit a room
+ [x] Keeping the same room number is not a duplicate
+ [x] Renaming to another rooms number is a duplicate
+ [x] Editing an unknown room gives 404
+ [x] Update room validates its input with data set "empty number"
+ [x] Update room validates its input with data set "blank number"
+ [x] Update room validates its input with data set "number too long"
+ [x] Update room validates its input with data set "floor not a number"
+ [x] Update room validates its input with data set "negative floor"
+ [x] Update room validates its input with data set "decimal floor"
+ [x] Update room validates its input with data set "empty floor"
+ [x] Update room validates its input with data set "occupied is derived"
+ [x] Update room validates its input with data set "unknown status"
+ [x] Update room validates its input with data set "type id zero"
+ [x] Update room validates its input with data set "unknown type"
+ [x] Update room validates its input with data set "type not numeric"
+ [x] Making a room available asks for confirmation when it has active bookings
+ [x] Confirming cancels the active bookings and saves the room
+ [x] Past canceled and completed bookings do not need confirmation
+ [x] Moving a room to maintenance does not cancel its bookings
+ [x] Admin can delete a room with no bookings
+ [x] A room with any booking history cannot be deleted with data set #0
+ [x] A room with any booking history cannot be deleted with data set #1
+ [x] A room with any booking history cannot be deleted with data set #2
+ [x] A room with any booking history cannot be deleted with data set #3
+ [x] Room statuses are synced from bookings
+
+Login
+ [x] Valid credentials log the user in
+ [x] Admin role is returned and stored in the session
+ [x] Response never contains the password hash
+ [x] Wrong password is rejected and no session is created
+ [x] Unknown user gets the same message as a wrong password
+ [x] Empty credentials are rejected with data set "both empty"
+ [x] Empty credentials are rejected with data set "empty password"
+ [x] Empty credentials are rejected with data set "empty username"
+ [x] Sql injection in the username does not bypass login
+ [x] Credentials sent in the query string are ignored
+ [x] Legacy plaintext password still works and is upgraded to a hash
+ [x] Wrong password for a legacy account does not change the stored password
+ [x] Submitting the stored hash as the password is rejected
+ [x] Login script does not output anything before the php tag
+
+Register
+ [x] Registers a new user and logs them in
+ [x] Stores a hashed password not the plain one
+ [x] Response does not expose the password
+ [x] The new account can log in afterwards
+ [x] Every required field must be filled in with data set "full name"
+ [x] Every required field must be filled in with data set "username"
+ [x] Every required field must be filled in with data set "password"
+ [x] Every required field must be filled in with data set "phone"
+ [x] Whitespace only values count as empty with data set "full name"
+ [x] Whitespace only values count as empty with data set "username"
+ [ ] Whitespace only values count as empty with data set "password"
+ [x] Whitespace only values count as empty with data set "phone"
+ [x] Passwords must match
+ [x] Password must be at least six characters
+ [x] A six character password is accepted
+ [x] Duplicate usernames are rejected
+ [x] Username is trimmed before the duplicate check and storage
+ [x] Cannot register as an admin
+ [x] Sql injection in the fields is stored as plain text
+ [x] Validation order checks mismatch before length
+
