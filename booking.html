@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="toolbar">
+        <a class="brand" href="rooms.html">Mini Hotel</a>
+        <div>
+            <a href="rooms.html">Rooms</a>
+            <a href="booking.html" class="active" aria-current="page">Book a Room</a>
+            <a href="manage-booking.html">My Booking</a>
+            <a href="admin.html" class="admin-link">Admin</a>
+            <button class="small-button" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <main class="container narrow">
+        <h1>Create Room Booking</h1>
+        <p class="transparent">How long will you be staying?</p>
+
+        <section class="panel">
+            <form id="bookingForm">
+                <label for="bookingRoom">Select Room</label>
+                <select id="bookingRoom" required></select>
+
+                <div class="form-grid">
+                    <div>
+                        <label for="bookingCheckIn">Check-in Date</label>
+                        <input type="date" id="bookingCheckIn" required>
+                    </div>
+                    <div>
+                        <label for="bookingCheckOut">Check-out Date</label>
+                        <input type="date" id="bookingCheckOut" required>
+                    </div>
+                </div>
+
+                <div class="summary">
+                    <p>Number of nights: <strong id="nightCount">0</strong></p>
+                    <p>Total Price: <strong id="totalPrice">0.00 JOD</strong></p>
+                </div>
+
+                <button type="submit">Confirm Reservation</button>
+                <p id="bookingMessage" class="message"></p>
+            </form>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>
