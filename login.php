@@ -1,5 +1,3 @@
-
-
 <?php
 session_start();
 require "db.php";
@@ -30,7 +28,7 @@ if ($user) {
     $validPassword = password_verify($password, $storedPassword);
 
    
-    if (!$validPassword && hash_equals($storedPassword, $password)) {
+    if (!$validPassword && password_get_info($storedPassword)['algo'] === null && hash_equals($storedPassword, $password)) {
 
         $validPassword = true;
         $newHash = password_hash($password, PASSWORD_DEFAULT);
