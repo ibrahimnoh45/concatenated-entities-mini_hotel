@@ -6,7 +6,7 @@ HOW TO RUN
 3. start xampp 
 4. start apache and MySQL
 5. open phpMyAdmin  through searching " http://localhost/phpMyAdmin " in your web browser
-6. create a database named mini_hotel and import the SQL file "mini_hotel into it"
+6. create a database named mini_hotel and import the SQL file "mini_hotel" into it
 7. open it with a browser using the either path to any html file  
 for example "http://localhost/mini_hotel/index.html".
 =================================================================================================================================
