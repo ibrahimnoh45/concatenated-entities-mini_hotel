@@ -1,0 +1,9 @@
+{
+  "name": "local/mini-hotel-tests",
+  "description": "Test suite for the mini hotel booking app",
+  "type": "project",
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "config": { "sort-packages": true }
+}
