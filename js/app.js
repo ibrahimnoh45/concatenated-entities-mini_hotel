@@ -795,7 +795,8 @@ if (editRoomForm && requireAdmin()) {
         try {
             let result = await adminPost("updateRoom", fields);
 
-            // admin can cancel active bookings and a confirmation button is there 
+            // admin can cancel active bookings and a confirmation button is there
+         
             if (!result.success && result.needs_confirmation) {
                 if (!confirm(result.message + "\n\nContinue and cancel those bookings?")) {
                     return;
