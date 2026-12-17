@@ -2,13 +2,13 @@ MINI HOTEL ROOM BOOKING SYSTEM
 
 HOW TO RUN
 1. install xampp
-2. cut or copy the folder named "mini_hotel" and paste it in the folder named "htdocs"
+2. cut or copy the unzipped folder and paste it in the folder named "htdocs" inside xampp folder
 3. start xampp 
 4. start apache and MySQL
-5. open phpMyAdmin  through searching " http://localhost/phpMyAdmin " in your web browser
+5. open phpMyAdmin  through searching "http://localhost/phpMyAdmin" in your web browser
 6. create a database named mini_hotel and import the SQL file "mini_hotel" into it
 7. open it with a browser using the either path to any html file  
-for example "http://localhost/mini_hotel/index.html".
+for example "http://localhost/concatenated-entities-mini_hotel-main/mini_hotel/index.html".
 =================================================================================================================================
 Use this admin account as admin accounts cannot be created through registration:
     admin / admin456
