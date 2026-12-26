@@ -19,6 +19,19 @@ login.php : log in related php code
 registration.php  : registration related php code
 api.php : booking rooms related operations php code 
 css : contains the style code for the html pages 
+=================================================================================================================================
+User guide : 
+After opening the page , either create a user account using the registration system by clicking on create an account link button .
+If u already have an account , enter the account information in the correct field and press log in .
+a page with available rooms will show up , u can filter the options with the filter system integrated in the page .
+u can filter the rooms using either  check-in and check-out dates, or room type, or room price by night, or all .
+when u select a room , you will be moved the the booking page where it will automatically select the room that u selected in the previous stage.
+enter the check-in and check-out date and book the room. rooms with an existing booking matching either 1 or both of the entry dates will result in a failure .
+and finally u can manage the rooms u booked in the hotel , by either editing the check-in and or check-out dates , or even deleting the booking.
+=================================================================================================================================
+Admin guide:
+an admin can do everything a normal user can do in addition to having a view over the entire system .
+an admin can edit rooms , bookings , and even room types . all operations r clear and easy to understand within the admin page that is only accessed by an admin.
 ================================================================================================================================= 
 Optional : 
 
